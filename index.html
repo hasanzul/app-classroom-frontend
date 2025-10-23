@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classroom Lengkap</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <span class="material-icons menu-icon" id="closeSidebar">menu</span>
+        <span class="app-title">Classroom</span>
+      </div>
+      <a href="#" class="sidebar-item active-link">
+        <span class="material-icons">home</span> Beranda
+      </a>
+      <a href="#" class="sidebar-item">
+        <span class="material-icons">calendar_today</span> Kalender
+      </a>
+      <div class="sidebar-section">
+        Mengajar <span class="material-icons expand-icon">expand_less</span>
+      </div>
+      <a href="#" class="sidebar-item sub-item">
+        <span class="material-icons">assignment</span> Untuk diperiksa
+      </a>
+      <a href="#" class="sidebar-item sub-item active-class">
+        <span class="class-avatar">S</span> sepasang mata
+      </a>
+      <a href="#" class="sidebar-item">
+        <span class="material-icons">folder_delete</span> Kelas yang diarsipkan
+      </a>
+      <a href="#" class="sidebar-item">
+        <span class="material-icons">settings</span> Setelan
+      </a>
+    </div>
+
+    <header class="top-bar">
+      <div class="left-section">
+        <span class="material-icons menu-icon" id="openSidebar">menu</span>
+        <span class="app-title">Classroom</span>
+        <span class="class-name-desktop"></span>
+      </div>
+      <!--navbar di ats kanan a-->
+      <div class="right-section">
+        <!--<span class="material-icons">apps</span>-->
+        <div class="profile-pic">profil kamu</div>
+      </div>
+    </header>
+
+    <nav class="class-nav">
+      <a href="#" class="nav-item active" data-tab="forum">Forum</a>
+      <a href="#" class="nav-item" data-tab="tugas">Tugas kelas</a>
+      <a href="#" class="nav-item" data-tab="orang">Orang</a>
+      <a href="#" class="nav-item" data-tab="nilai">Nilai</a>
+    </nav>
+
+    <div class="main-content">
+      <div class="class-area">
+        <div class="class-banner">
+          <div class="class-name-overlay">sepasang mata</div>
+          <button class="customize-btn">Sesuaikan</button>
+        </div>
+
+        <div class="tab-content-wrapper">
+          <div id="content-forum" class="tab-content">
+            <div class="left-panel">
+              <div class="class-info-box">
+                <p class="info-title">Kode Kelas</p>
+                <div class="code-section">
+                  <span id="classCode">g6gsvtm3d</span>
+                  <span class="material-icons dots-icon" onclick="toggleMenu()"
+                    >more_vert</span
+                  >
+                </div>
+                <p class="info-footer">Mendatang</p>
+                <p class="info-note">Tidak ada tugas yang perlu</p>
+              </div>
+            </div>
+            <div class="right-panel">
+              <div class="announcement-box">
+                <div class="user-avatar">A</div>
+                <span class="announcement-text"
+                  >Umumkan sesuatu kepada Kelas Anda</span
+                >
+                <span class="material-icons share-icon">send</span>
+              </div>
+              <div class="post-box">
+                <div class="post-header">
+                  <div class="user-avatar-post">Z</div>
+                  <div class="post-meta">
+                    <h3>zulfikri nurhasan</h3>
+                    <span class="post-date">21.02</span>
+                  </div>
+                  <span class="material-icons post-dots">more_vert</span>
+                </div>
+                <div class="post-body">
+                  <p>ruang belajar antara pengajar dan pengajar</p>
+                  <p>
+                    bagi temen yang mau belajar soal story telling dan copy
+                    wratting cocok bgt kelas ini ya manty-temen yuhu
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="content-tugas" class="tab-content hidden centered-content">
+            <button class="create-button">
+              <span class="material-icons">add</span> Buat
+            </button>
+            <div class="empty-state-illustration">
+              <div class="illustration-placeholder">Tampilan Ilustrasi</div>
+              <p>Di sinilah Anda akan memberikan tugas</p>
+            </div>
+          </div>
+
+          <div id="content-orang" class="tab-content hidden centered-content">
+            <div class="user-list-container">
+              <h2 class="section-title">Pengajar</h2>
+              <div class="user-list-item">
+                <div class="user-avatar-post">A</div>
+                <span class="user-name">Anda (Pengajar Utama)</span>
+              </div>
+              <hr />
+              <h2 class="section-title">Teman Sekelas</h2>
+              <div class="user-list-item">
+                <div class="user-avatar-post" style="background-color: #388e3c">
+                  S
+                </div>
+                <span class="user-name">Siswa Contoh 1</span>
+              </div>
+              <div class="user-list-item">
+                <div
+                  class="user-avatar-post"
+                  style="background-color: #fdd835; color: #333"
+                >
+                  B
+                </div>
+                <span class="user-name">Budi Pratama</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="content-nilai" class="tab-content hidden centered-content">
+            <h2 class="section-title">Nilai</h2>
+            <div class="empty-state-illustration">
+              <div class="illustration-placeholder">
+                Tampilan Ilustrasi Nilai
+              </div>
+              <p>
+                Nilai akan muncul di sini setelah Anda memberikan tugas dan
+                siswa mengirimkannya.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
